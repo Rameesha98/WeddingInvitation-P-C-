@@ -1,0 +1,238 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+html, body {
+  width: 100%;
+  min-height: 100%;
+  font-family: 'Cormorant Garamond', serif;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* MOBILE HEIGHT FIX */
+:root {
+  --vh: 100vh;
+}
+
+@supports (height: 100dvh) {
+  :root {
+    --vh: 100dvh;
+  }
+}
+
+/* BACKGROUND VIDEO */
+#bgVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--vh);
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--vh);
+  background: rgba(0,0,0,0.45);
+  z-index: -1;
+}
+
+/* HERO + MAIN */
+#hero, #main {
+  min-height: var(--vh);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* HERO FIX */
+#hero {
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* MAIN HIDDEN INITIALLY */
+#main {
+  display: none;
+}
+
+/* CARD */
+.card {
+  width: 92%;
+  max-width: 420px;
+
+  padding: 28px 22px; /* increased height */
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,0.25);
+
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 16px; /* more spacing */
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* NAMES */
+.names {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(22px, 5vw, 28px);
+  letter-spacing: 2px;
+}
+
+.cinema {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(26px, 6vw, 34px);
+}
+
+.and {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(16px, 4vw, 20px);
+}
+
+/* TEXT */
+.text {
+  font-size: clamp(15px, 3.2vw, 15px);
+  line-height: 1.7; /* improved spacing */
+}
+
+.together,
+.request {
+  font-size: clamp(13px, 3.2vw, 15px);
+  font-style: italic;
+  opacity: 0.9;
+  margin-bottom: 5px;
+}
+
+/* DATE */
+.date {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(16px, 4vw, 20px);
+  letter-spacing: 1px;
+  margin: 8px 0;
+}
+
+/* LINE */
+.line {
+  height: 1px;
+  width: 90%;
+  background: rgba(255,255,255,0.4);
+  margin: 6px 0;
+}
+
+/* COUNTDOWN */
+#countdown {
+  font-size: 20px;
+  color: #fffff;
+  margin: 6px 0;
+  font-weight: bold;
+}
+
+/* LOCATION */
+.location {
+  font-size: 14px;
+}
+
+.location p:first-child {
+  font-weight: bold;
+  color: #fffff;
+}
+
+/* BUTTON CONTAINER */
+.bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  max-width: 260px;
+
+  padding: 12px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.4);
+
+  color: #ffffff;
+  text-align: center;
+
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.05);
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 50%;
+
+  cursor: pointer;
+}
+
+/* ENTER BUTTON */
+.enter-btn {
+  margin-top: 20px;
+}
+
+/* ANIMATIONS */
+.fade-out {
+  animation: fadeOut 0.8s forwards;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

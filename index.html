@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Cormorant+Garamond&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- BACKGROUND VIDEO -->
+<video autoplay muted loop playsinline id="bgVideo">
+  <source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<div class="music-btn" onclick="toggleMusic()">🎵</div>
+
+<!-- HERO -->
+<section id="hero">
+  <h1 class="cinema">Pasindu</h1>
+  <div class="and">and</div>
+  <h1 class="cinema">Chamodi</h1>
+  <button onclick="enterSite()" class="btn enter-btn">Enter</button>
+</section>
+
+<!-- MAIN -->
+<section id="main">
+<div class="card">
+
+<div class="top">
+  <h1 class="names">PASINDU</h1>
+  <div class="and">and</div>
+  <h1 class="names">CHAMODI</h1>
+</div>
+
+<div class="middle">
+
+<p class="text">Son of Mr. Jayantha Wijesooriya & </p>
+<p class="text">Mrs. Nilusha Nanayakkara</p>
+
+<p class="together">— Together with —</p>
+
+<p class="text">Daughter of Mr. Altin Rajakaruna &</p>
+<p class="text">Mrs. Nishanthi Perera</p>
+
+<p class="request">To celebrate their wedding</p>
+
+<div class="date-block">
+  <center><div class="line"></div></center>
+  <p class="date">THURSDAY | 11TH MARTCH 2027</p>
+  <center><div class="line"></div></center>
+</div>
+  
+<div id="countdown"></div>
+  
+<div class="location">
+  <p>Wedding Function at 6.13 A.M</p>
+  <p>Yuki Grand Hotel</p>
+</div>
+
+</div>
+
+<div class="bottom">
+  <button class="btn" onclick="openWedding()">View Location</button>
+</div>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
